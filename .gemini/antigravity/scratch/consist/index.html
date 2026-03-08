@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consist — Build Lasting Habits</title>
+  <meta name="description"
+    content="Consist is a premium, psychology-driven habit tracker to help you build long-term consistency. Track streaks, earn XP, and unlock insights." />
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://consist.app/">
+  <meta property="og:title" content="Consist — Build Lasting Habits">
+  <meta property="og:description" content="A psychology-driven habit tracker designed to help you stick to your goals.">
+  <meta property="og:image" content="/icon.svg">
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Consist — Build Lasting Habits">
+  <meta property="twitter:description"
+    content="A psychology-driven habit tracker designed to help you stick to your goals.">
+  <meta name="theme-color" content="#0f0f1a">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+  <div id="root"></div>
+  <script>
+    window.addEventListener('error', function (event) {
+      var overlay = document.createElement('div');
+      overlay.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:red;color:white;z-index:999999;padding:2rem;font-family:monospace;white-space:pre-wrap;';
+      overlay.textContent = 'Runtime Crash:\\n' + event.message + '\\n' + event.filename + ':' + event.lineno + '\\n\\n' + (event.error ? event.error.stack : '');
+      document.body.appendChild(overlay);
+    });
+  </script>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
